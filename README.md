@@ -1,7 +1,7 @@
 # Seyrella güncellemeleri
 
-Güncel sürüm: **1.3.5**
+Güncel sürüm: **1.3.6**
 
-Vitrinde her dizi ve film bir kez görünüyor, son izlenen kanallar yukarıda listeleniyor. Yeni eklenen filmlerde yeni yapımlar başta, aynı film iki kez çıkmıyor.
+Güncelleme sorusu artık her açılışta denetleniyor; internet geç gelirse program kendiliğinden yeniden deniyor. Vitrinde son izlenen kanallar yukarıda, her dizi ve film bir kez. Yeni eklenen filmlerin sırası düzeltildi.
 
 Bu depo yalnızca Seyrella'nın kendiliğinden indirdiği imzalı kurulum parçalarını içerir; kaynak kodu, anahtar ya da kişisel bilgi bulunmaz. Program, imzası ve SHA-256 özeti doğrulanmayan hiçbir dosyayı kurmaz.
